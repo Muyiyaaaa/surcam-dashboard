@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "syncedAt": 1795223403002,
+  "syncedAt": 1795309802648,
   "encrypted": true,
   "vehicles": 1,
-  "trips": 18,
-  "details": 51,
-  "bytes": 459892,
+  "trips": 25,
+  "details": 58,
+  "bytes": 532221,
   "failures": []
 }
